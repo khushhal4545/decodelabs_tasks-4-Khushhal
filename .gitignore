@@ -1,0 +1,21 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS / editor cruft
+.DS_Store
+*.swp
+
+# Generated output (annotated images from runs) - keep the folder, not the contents
+output/*
+!output/.gitkeep
+
+# Logs
+*.log

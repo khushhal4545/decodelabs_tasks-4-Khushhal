@@ -1,0 +1,9 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[project]
+name = "ai-project-4-image-text-recognition"
+version = "1.0.0"
+description = "DecodeLabs Project 4 — Image or Text Recognition (Basic): OCR and Object Detection pipelines."
+requires-python = ">=3.10"
